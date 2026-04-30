@@ -1,0 +1,144 @@
+{
+  "quiz_questions": [
+    {
+      "id": "goal",
+      "text": "What is your primary fitness goal?",
+      "options": [
+        { "value": "muscle", "label": "Build Muscle (Hypertrophy) 💪" },
+        { "value": "strength", "label": "Increase Strength (Power) 🦍" },
+        { "value": "weight_loss", "label": "Lose Weight (Fat Loss) 🔥" }
+      ]
+    },
+    {
+      "id": "focus",
+      "text": "Which area do you want to focus on today?",
+      "options": [
+        { "value": "chest", "label": "Chest 🛡️" },
+        { "value": "back", "label": "Back 🦅" },
+        { "value": "legs", "label": "Legs 🦵" },
+        { "value": "arms", "label": "Arms 🦾" },
+        { "value": "shoulders", "label": "Shoulders 🗿" },
+        { "value": "full_body", "label": "Full Body 🌟" }
+      ]
+    }
+  ],
+  "exercise_data": [
+    {
+      "name": "Barbell Bench Press",
+      "emoji": "🏋️‍♂️✨",
+      "body_part": "chest",
+      "goals": ["muscle", "strength"],
+      "difficulty": "Intermediate",
+      "instructions": "Lie on a flat bench, grip the bar slightly wider than shoulder-width, and lower it to your mid-chest before driving it back up.",
+      "pro_tip": "Keep your feet planted firmly on the floor for stability."
+    },
+    {
+      "name": "Incline Dumbbell Press",
+      "emoji": "💪💺",
+      "body_part": "chest",
+      "goals": ["muscle"],
+      "difficulty": "Beginner",
+      "instructions": "Set a bench to a 30-45 degree incline. Press the dumbbells up from your shoulders until arms are straight.",
+      "pro_tip": "Don't clink the weights at the top; keep tension on the muscles."
+    },
+    {
+      "name": "Deadlift",
+      "emoji": "🏗️😤",
+      "body_part": "back",
+      "goals": ["strength", "muscle"],
+      "difficulty": "Advanced",
+      "instructions": "With feet hip-width apart, hinge at the hips to grab the bar. Keep your back flat and pull the bar up along your shins until standing.",
+      "pro_tip": "Don't let your lower back round; keep your core extremely tight."
+    },
+    {
+      "name": "Bent-Over Rows",
+      "emoji": "🚣‍♂️🦍",
+      "body_part": "back",
+      "goals": ["muscle", "strength"],
+      "difficulty": "Intermediate",
+      "instructions": "Hinge forward at the hips, keeping your back flat. Pull the barbell toward your lower ribs, squeezing your shoulder blades.",
+      "pro_tip": "Look at a spot on the floor 3 feet in front of you to keep your neck neutral."
+    },
+    {
+      "name": "Lat Pulldowns",
+      "emoji": "🦅⬇️",
+      "body_part": "back",
+      "goals": ["muscle", "weight_loss"],
+      "difficulty": "Beginner",
+      "instructions": "Sit at the machine and pull the bar down toward your upper chest, focusing on using your back muscles rather than your arms.",
+      "pro_tip": "Think about pulling your elbows down to your pockets."
+    },
+    {
+      "name": "Barbell Back Squat",
+      "emoji": "🦵🏋️‍♂️",
+      "body_part": "legs",
+      "goals": ["strength", "muscle"],
+      "difficulty": "Advanced",
+      "instructions": "Rest the bar on your upper back. Squat down by sitting your hips back until your thighs are parallel to the floor.",
+      "pro_tip": "Inhale and hold your breath at the top to create internal pressure and protect your spine."
+    },
+    {
+      "name": "Romanian Deadlift",
+      "emoji": "🍑🔥",
+      "body_part": "legs",
+      "goals": ["muscle", "strength"],
+      "difficulty": "Intermediate",
+      "instructions": "Lower the bar by pushing your hips back, keeping your legs mostly straight. Go until you feel a stretch in your hamstrings.",
+      "pro_tip": "Keep the bar in contact with your legs the entire time."
+    },
+    {
+      "name": "Dumbbell Lunges",
+      "emoji": "🚶‍♂️💥",
+      "body_part": "legs",
+      "goals": ["weight_loss", "muscle"],
+      "difficulty": "Beginner",
+      "instructions": "Step forward with one leg and lower your hips until both knees are bent at about a 90-degree angle.",
+      "pro_tip": "Keep your torso upright; don't lean forward as you step."
+    },
+    {
+      "name": "Overhead Press",
+      "emoji": "🚀🆙",
+      "body_part": "shoulders",
+      "goals": ["strength", "muscle"],
+      "difficulty": "Intermediate",
+      "instructions": "Press the bar from your upper chest to locked out over your head, keeping your core tight.",
+      "pro_tip": "Squeeze your glutes hard to prevent your lower back from arching."
+    },
+    {
+      "name": "Lateral Raises",
+      "emoji": "👐🦅",
+      "body_part": "shoulders",
+      "goals": ["muscle"],
+      "difficulty": "Beginner",
+      "instructions": "With dumbbells at your sides, lift your arms out to the sides until they are level with your shoulders.",
+      "pro_tip": "Lead with your elbows and don't swing your body."
+    },
+    {
+      "name": "Hammer Curls",
+      "emoji": "🔨💪",
+      "body_part": "arms",
+      "goals": ["muscle"],
+      "difficulty": "Beginner",
+      "instructions": "Hold dumbbells with your palms facing your body. Curl the weights toward your shoulders like you're holding a hammer.",
+      "pro_tip": "Don't let your elbows move forward or backward; keep them pinned to your sides."
+    },
+    {
+      "name": "Tricep Pushdowns",
+      "emoji": "🧲⬇️",
+      "body_part": "arms",
+      "goals": ["muscle", "weight_loss"],
+      "difficulty": "Beginner",
+      "instructions": "Using a cable machine, push the bar or rope down until your arms are fully extended at your sides.",
+      "pro_tip": "Only your forearms should move; keep your upper arms still."
+    },
+    {
+      "name": "Clean and Press",
+      "emoji": "🧹🏋️‍♂️",
+      "body_part": "full_body",
+      "goals": ["strength", "weight_loss"],
+      "difficulty": "Advanced",
+      "instructions": "Explosively pull the bar from the floor to your shoulders, then press it overhead.",
+      "pro_tip": "This is a power movement. Move with speed and intent."
+    }
+  ]
+}
